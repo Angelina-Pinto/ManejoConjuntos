@@ -1,0 +1,11 @@
+CentroAmerica = {Guatemala,ElSalvador,Honduras,Nicaragua,CostaRica,Panama}
+
+Caribe = {Cuba,Jamaica,RD,Haiti,PuertoRico}  
+
+NorteAmerica = {Canada,EstadosUnidos,Mexico}
+
+MesoAmerica = -*
+
+
+
+{Mexico} + CentroAmerica
